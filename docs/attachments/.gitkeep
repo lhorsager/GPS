@@ -1,0 +1,12 @@
+# Attachments
+
+Store images, PDFs, exports, and other binary files referenced from notes.
+
+Suggested naming: `YYYY-MM-DD-subject-description.ext`
+
+Examples:
+
+- `2026-06-13-architecture-block-diagram.png`
+- `gnss-module-datasheet.pdf`
+
+Do not duplicate large CAD files here — keep native CAD in `/enclosure`, `/hardware`, etc. at repo root and link PDFs or renders from this folder if needed.

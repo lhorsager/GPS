@@ -1,0 +1,20 @@
+# Obsidian — personal / machine-specific
+docs/.obsidian/workspace.json
+docs/.obsidian/workspace-mobile.json
+docs/.obsidian/hotkeys.json
+docs/.obsidian/graph.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# Build artifacts (future)
+**/build/
+**/dist/
+**/.cache/
